@@ -17,6 +17,11 @@ curl -sS "$BASE/api/v1/earthquakes/?min_magnitude=2&page_size=3"
 curl -sS "$BASE/api/v1/trends/?min_magnitude=2"
 ```
 
+![Paginated earthquake API response with a next-page link and one demo quake](docs/images/earthquake-api.png)
+
+*Example response with one demo quake per page.*
+
+
 | GET endpoint | What you get |
 | --- | --- |
 | `/health/` | `200` when PostgreSQL answers. This can succeed while imports are running. |
